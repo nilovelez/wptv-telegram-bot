@@ -256,10 +256,10 @@ function prepareTelegramMessage($item, $instantView, $channelTitle)
     // Format message
     // $message .= "Source: <i><b>" . $channelTitle . "</b> - " . $pubDate . "</i>" . PHP_EOL;
     // $message .= PHP_EOL;
-    $message .= "<b>" . $itemTitle . "</b>" . PHP_EOL;
-    $message .= $itemDesc . PHP_EOL;
-    $message .= PHP_EOL;
+    $message .= "📺 <b>" . $itemTitle . "</b>" . PHP_EOL;
     $message .= $itemLink;    
+    $message .= PHP_EOL;
+    $message .= $itemDesc . PHP_EOL;
 
     return [$message, $itemTitle];
 }
