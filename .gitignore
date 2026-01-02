@@ -1,0 +1,6 @@
+# Configuration file with sensitive data
+config_ini.php
+
+# Log and state files
+rss_state.json
+rss_log.txt
